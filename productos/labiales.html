@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labiales</title>
+    <link rel="stylesheet" href="../build/css/app.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor contenido-header">
+            <div class="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="izquierda">
+                <a href="#">Nosotros</a>
+                <a href="#">Blog</a>
+            </nav>
+            <div class="medio">
+                <a href="/index.html"><img class="logo" height="100px" width="100px" src="/src/img/gallery/emella.png"
+                        alt="">
+                </a>
+            </div>
+            <div class="derecha">
+                <div class="iconos">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                        <path d="M21 21l-6 -6" />
+                    </svg>
+
+                    <a href="/login.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                        <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                    </svg>
+                    </a>
+
+                    <a href="/favoritos.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                    </svg>
+                    </a>
+
+                    <a href="/carrito.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-shopping-bag" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304z" />
+                        <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+                    </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Sección para los enlaces -->
+        <nav class="contenedor enlaces-header">
+            <a href="/productos/labiales.html">Labiales</a>
+            <a href="/productos/polvos.html">Polvos</a>
+            <a href="/productos/rubores.html">Rubores</a>
+            <a href="/productos/sombras.html">Sombras</a>
+            <a href="/productos/baseycorrecto.html">Base y Corrector</a>
+            <a href="/productos/pestanas.html">Pestañas</a>
+            <a href="/productos/cejas.html">Cejas</a>
+        </nav>
+    </header>
+
+    <main class="contenedor productos">
+        <h4 class="titulo-producto">Nuestra Colección de Bases y Correctores</h4>
+
+        <div class="filtros">
+            <label for="marca">Filtrar por Marca:</label>
+            <select id="marca">
+                <option value="todas">Todas</option>
+                <option value="italia">Italia</option>
+                <option value="beauty">Beauty</option>
+                <option value="new">NewYork</option>
+                <option value="beauvisage">BeauVisage</option>
+
+            </select>
+
+            <label for="precio">Filtrar por Precio:</label>
+            <select id="precio">
+                <option value="todos">Todos</option>
+                <option value="bajo">Menos de 100</option>
+                <option value="medio">Entre 100 y 200</option>
+                <option value="alto">Más de 200</option>
+            </select>
+        </div>
+
+        <div class="grid-productos">
+
+            <div class="producto" data-marca="beauty" data-precio="90">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial1.png" alt="Producto 1">
+                <div class="info-producto">
+                    <h3>Beauty</h3>
+                    <p>Labial</p>
+                    <p>LPS 100</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Labial","precio":100,"imagen":"../src/img/gallery/full/Labial1.npg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Labial","precio":100,"imagen":"../src/img/gallery/full/Labial1.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="beauty" data-precio="70">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial2.png" alt="Producto 2">
+                <div class="info-producto">
+                    <h3>Beauty</h3>
+                    <p>Labial</p>
+                    <p>LPS 70</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Labial","precio":70,"imagen":"../src/img/gallery/full/Labial2.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Labial","precio":70,"imagen":"../src/img/gallery/full/Labial2.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="beauvisage" data-precio="80">
+                <img class="tarjeta" src="../src/img/gallery/full/3.jpg" alt="Producto 2">
+                <div class="info-producto">
+                    <h3>Beau Visage</h3>
+                    <p>Tinta</p>
+                    <p>LPS 80</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Tinta","precio":80,"imagen":"../src/img/gallery/full/3.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Tinta","precio":80,"imagen":"../src/img/gallery/full/3.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="beauvisage" data-precio="280">
+                <img class="tarjeta" src="../src/img/gallery/full/Labiales3.png" alt="Producto 4">
+                <div class="info-producto">
+                    <h3>Beau Visage</h3>
+                    <p>Gloss</p>
+                    <p>LPS 280</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Gloss","precio":280,"imagen":"../src/img/gallery/full/Labiales3.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Gloss","precio":280,"imagen":"../src/img/gallery/full/Labiales3.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="beauty" data-precio="140">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial4.png" alt="Producto 5">
+                <div class="info-producto">
+                    <h3>Beauty</h3>
+                    <p>Gloss</p>
+                    <p>LPS 140</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Gloss","precio":140,"imagen":"../src/img/gallery/full/Labial4.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beauty","descripcion":"Gloss","precio":140,"imagen":"../src/img/gallery/full/Labial4.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="new" data-precio="100">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial5.png" alt="Producto 6">
+                <div class="info-producto">
+                    <h3>New</h3>
+                    <p>Labial Matte</p>
+                    <p>LPS 100</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"New","descripcion":"Labial Matte","precio":100,"imagen":"../src/img/gallery/full/Labial5.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"New","descripcion":"Labial Matte","precio":100,"imagen":"../src/img/gallery/full/abial5.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="italia" data-precio="200">
+                <img class="tarjeta" src="../src/img/gallery/full/7.jpg" alt="Producto 7">
+                <div class="info-producto">
+                    <h3>Italia Deluxe</h3>
+                    <p>Labiales Mate</p>
+                    <p>LPS 200</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Labiales Mate","precio":200,"imagen":"../src/img/gallery/full/7.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Labiales Mate","precio":200,"imagen":"../src/img/gallery/full/7.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="producto" data-marca="italia" data-precio="110">
+                <img class="tarjeta" src="../src/img/gallery/full/8.jpg" alt="Producto 8">
+                <div class="info-producto">
+                    <h3>Italia Deluxe</h3>
+                    <p>Phat Lip Oil</p>
+                    <p>LPS 110</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Phat Lip Oil","precio":110,"imagen":"../src/img/gallery/full/8.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Phat Lip Oil","precio":110,"imagen":"../src/img/gallery/full/8.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="producto" data-marca="italia" data-precio="110">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial6.png" alt="Producto 9">
+                <div class="info-producto">
+                    <h3>Italia Deluxe</h3>
+                    <p>Labial Gloss</p>
+                    <p>LPS 110</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Labial Gloss","precio":110,"imagen":"../src/img/gallery/full/Labial6.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Italia Deluxe","descripcion":"Labial Gloss","precio":110,"imagen":"../src/img/gallery/full/Labial6.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="beauvisage" data-precio="300">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial7.png" alt="Producto 10">
+                <div class="info-producto">
+                    <h3>Beau Visage</h3>
+                    <p>Labial</p>
+                    <p>LPS 300</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Labial","precio":300,"imagen":"../src/img/gallery/full/Labial7.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"Beau Visage","descripcion":"Labial","precio":300,"imagen":"../src/img/gallery/full/Labial7.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="new" data-precio="300">
+                <img class="tarjeta" src="../src/img/gallery/full/Labial8.png" alt="Producto 11">
+                <div class="info-producto">
+                    <h3>New York</h3>
+                    <p>Lip Oil</p>
+                    <p>LPS 300</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"New York","descripcion":"Lip Oil","precio":300,"imagen":"../src/img/gallery/full/Labial8.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"New York","descripcion":"Lip Oil","precio":300,"imagen":"../src/img/gallery/full/Labial8.png"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="producto" data-marca="new" data-precio="300">
+                <img class="tarjeta" src="../src/img/gallery/full/13.jpg" alt="Producto 12">
+                <div class="info-producto">
+                    <h3>NewYork</h3>
+                    <p>Jelly Tint</p>
+                    <p>LPS 110</p>
+                    <button class="favorito-btn"
+                        data-producto='{"nombre":"NewYork","descripcion":"Jelly Tint","precio":110,"imagen":"../src/img/gallery/full/13.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="24"
+                            height="24" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </button>
+                    <button class="carrito-btn"
+                        data-producto='{"nombre":"NewYork","descripcion":"Jelly Tint","precio":110,"imagen":"../src/img/gallery/full/13.jpg"}'>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <!-- Footer -->
+    <div class="contenedor contenedor-informacion">
+        <!-- Sección de Ubicación -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">TIENDA EN LINEA/SAN PEDRO SULA</h6>
+            <p class="texto-footer">
+                Barrio Los Andes <br>
+                Realizamos envíos a cualquier <br>
+                parte de Honduras
+            </p>
+        </div>
+
+        <!-- Sección de Contacto -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">CONTÁCTANOS</h6>
+            <p class="texto-footer">
+                EMELLA, S. De R. L. <br>
+                Llamadas: +504 9867-7946 <br>
+                emella83@gmail.com
+            </p>
+        </div>
+
+        <!-- Sección de Términos y Condiciones -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Términos y Condiciones</h6>
+            <p class="texto-footer">
+                Términos del servicio<br>
+                Política de Cambios <br>
+                Política de Privacidad
+            </p>
+        </div>
+
+        <!-- Sección de Redes Sociales -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Síguenos</h6>
+            <p class="texto-footer">Síguenos en nuestras redes sociales</p>
+
+            <div class="iconos-container">
+                <!-- Icono Instagram -->
+                <div class="icono">
+                    <p class="icono-nombre">Instagram</p>
+                    <a href="https://www.instagram.com/emellapw/"
+                        target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-instagram"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" />
+                            <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                            <path d="M16.5 7.5l0 .01" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono Facebook -->
+                <div class="icono">
+                    <p class="icono-nombre">Facebook</p>
+                    <a href="https://www.facebook.com/profile.php?id=61564186261532&mibextid=ZbWKwL" target="_blank"
+                        class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-facebook"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono TikTok -->
+                <div class="icono">
+                    <p class="icono-nombre">TikTok</p>
+                    <a href=" " target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-tiktok"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-btn">
+        <a href="https://wa.me/50498677946" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" width="60"
+                height="60">
+        </a>
+        <p class="whatsapp-text">¿Necesitas ayuda?</p>
+    </div>
+
+    <!-- Derechos reservados -->
+    <footer class="derechos">
+    <p>© 2025, Emella Makeup</p>
+    </footer>
+
+    <script src="/favoritos.js"></script>
+    <script src="/carrito.js"></script>
+    <script src="/build/js/app.js"></script>
+</body>
+
+</html>

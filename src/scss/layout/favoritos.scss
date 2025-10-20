@@ -1,0 +1,115 @@
+@use 'base/variables' as v;
+@use 'sass:color'; 
+
+/* Estilo general 
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}*/
+
+/* Estilos para la página de favoritos */
+.favoritos {
+    margin: 20px 0;
+    max-width: 90%; 
+    margin-left: auto; 
+    margin-right: auto; 
+}
+
+#favoritos-list {
+    margin-bottom: 20px;
+}
+
+.favorito-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    justify-content: space-between; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+    background: #fff;
+    transition: box-shadow 0.3s; 
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.favorito-item:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.favorito-item img {
+    height: 200px; 
+    width: auto; 
+    margin-right: 20px; 
+}
+
+.favorito-item div {
+    flex-grow: 1;
+    margin-right: 20px; 
+}
+
+.favorito-item h4 {
+    margin: 0 0 5px 0; 
+}
+
+.favorito-item p {
+    margin: 0;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-end; 
+}
+
+.agregar-btn,
+.eliminar-btn {
+    background: v.$rosado; 
+    color: white;
+    border: none;
+    padding: 5px 6px; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-bottom: 5px; 
+    max-width: 200px; 
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+.agregar-btn:hover {
+    background-color: color.adjust(v.$rosado, $lightness: -20%);
+}
+
+.eliminar-btn {
+    background: #ff6347; 
+}
+
+.eliminar-btn:hover {
+    background: #ff2e2e; 
+}
+
+/* Estilos responsivos */
+@media (max-width: 600px) {
+    .favorito-item {
+        flex-direction: column; 
+        align-items: flex-start; 
+    }
+    
+    .favorito-item img {
+        margin-bottom: 10px; 
+    }
+    
+    .botones {
+        align-items: flex-start; 
+        width: 100%; 
+    }
+}
+.botones-grupales {
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 20px; 
+    gap: 2rem;
+}

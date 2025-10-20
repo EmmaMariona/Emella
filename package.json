@@ -1,0 +1,23 @@
+{
+  "name": "vansue",
+  "version": "1.0.0",
+  "description": "Proyecto de la pagina web de Vansue.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch src/scss:build/css",
+    "dev": "gulp"
+  },
+  "keywords": [
+    "SASS",
+    "GULP",
+    "Gulp"
+  ],
+  "author": "Oscar Calix",
+  "license": "ISC",
+  "devDependencies": {
+    "gulp": "^5.0.0",
+    "gulp-sass": "^5.1.0",
+    "sass": "^1.79.4"
+  }
+}

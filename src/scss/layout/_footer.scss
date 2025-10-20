@@ -1,0 +1,38 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.contenedor-informacion{
+    margin-bottom: 5;
+
+    @include m.tablet{
+        @include m.grid(2, 2rem);
+    }
+    @include m.desktop{
+        @include m.grid(4, 2rem);
+    }
+}
+
+.iconos-container{
+    display: flex;
+    gap: 3rem;
+    text-align: center;
+}
+.icono-nombre{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.derechos {
+    background-color: #ffe6f2; /* Fondo rosado claro */
+    color: #333; /* Texto en gris oscuro para contraste */
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    border-top: 2px solid #ff66b2; /* Línea superior rosada */
+    bottom: 0;
+    width: 100%;
+}
+
+.derechos p {
+    margin: 0; /* Elimina el margen del párrafo para mejor alineación */
+    line-height: 1.5;
+}

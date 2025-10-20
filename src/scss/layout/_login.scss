@@ -1,0 +1,133 @@
+@use 'base/variables' as v;
+@use 'sass:color'; // Importa el módulo color para usar color.adjust()
+
+.main-content{
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-login{
+    width: 60rem;
+    background-color: #fff;
+    padding: 4rem;
+    border-radius: 2.2rem;
+    box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.1);
+    transition: margin-top 0.3s ease;
+}
+
+.botones-login{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+
+    button {
+        width: 48%;
+        padding: 1.5rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1.8rem;
+        font-weight: bold;
+    }
+
+    #login-btn{
+        background-color: v.$rosado;
+        color: v.$blanco;
+    }
+
+    #registrar-btn{
+        background-color: v.$rosado;
+        color: v.$blanco;
+    }
+}
+.form {
+    display: none;
+}
+.form.active{
+    display: block;
+}
+
+.google-btn{
+    background-color: v.$rosado;
+    color: v.$blanco;
+    padding: 1.2rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+}
+.opcion{
+    margin: 1.5rem 0;
+    font-size: 1.6rem;
+    color: #555;
+    text-align: center;
+}
+input{
+    width: 100%;
+    margin: 1.2rem 0;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.4rem;
+    font-size: 1.8rem;
+}
+
+.show-password{
+    display: flex;
+    align-items: center;
+    margin-top: -5px;
+
+    input{
+        margin-right: 0.5rem;
+    }
+}
+
+.forgot-password {
+    display: block;
+    margin: 1rem 0;
+    color: v.$rosado;
+    text-decoration: none;
+
+    &:hover{
+        text-decoration: underline;
+    }
+}
+
+.submit-btn{
+    width: 100%;
+    padding: 1.5rem;
+    background-color: v.$rosado;
+    color: v.$blanco;
+    border: none;
+    border-radius: 0.4rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    margin-top: 1.5rem;
+
+    &:hover{
+            background-color: color.adjust(v.$rosado, $lightness: -20%);
+            text-decoration: underline;
+    }
+}
+.terms{
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    text-align: left;
+
+    input{
+        margin-right: 0.4rem;
+    }
+
+    a{
+        color: v.$rosado;
+        text-decoration: none;
+
+        &:hover{
+            text-decoration: underline;
+        }
+    }
+}

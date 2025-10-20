@@ -1,0 +1,194 @@
+/* Estilos generales del carrito */
+.carrito-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilo para el contenedor del carrito */
+#carrito-list {
+    flex: 3;
+    /* Ajusta el tamaño del contenedor de productos */
+}
+
+.total-carrito {
+    flex: 1;
+    text-align: right;
+    margin-top: 0;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    /* Fijar posición a la derecha */
+}
+
+.carrito-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: relative; /* Necesario para posicionar el botón X en la esquina */
+}
+
+.carrito-item img {
+    width: 100px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.producto-info {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex: 2;
+}
+
+.eliminar-producto_carrito {
+    background-color: transparent;
+    border: none;
+    color: #e74c3c; /* Rojo suave para la X */
+    font-size: 2.8rem;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 0;
+    position: absolute; /* Mueve la X */
+    top: 5px; /* Ajuste desde la parte superior */
+    right: 5px; /* Ajuste desde la parte derecha */
+    transition: color 0.26s;
+}
+
+.eliminar-producto_carrito:hover {
+    color: #c0392b; /* Rojo más oscuro al pasar el mouse */
+}
+
+.info-producto {
+    flex: 1;
+}
+
+.info-producto h4 {
+    margin: 0;
+}
+
+.producto-cantidad,
+.producto-total {
+    flex: 1;
+    text-align: center;
+}
+
+.producto-cantidad input {
+    width: 60px;
+    padding: 5px;
+}
+
+.regalo {
+    font-size: 0.9em;
+    color: #666;
+    margin: 10px 0;
+}
+
+.finalizar-compra-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.finalizar-compra-btn:hover {
+    background-color: #555;
+}
+
+/* Estilos para pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+    .carrito-contenido {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Los elementos del carrito deben apilarse uno debajo del otro */
+    #carrito-list {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* Ajustar la disposición de los productos */
+    .carrito-item {
+        flex-direction: column;
+        padding: 15px;
+        width: 100%;
+    }
+
+    /* Ajustar las imágenes para que no sean tan grandes */
+    .producto-info img {
+        width: 40%;
+        margin-right: 0;
+    }
+
+    /* Ajuste de la cantidad y total a la izquierda */
+    .producto-cantidad, .producto-total {
+        width: 100%;
+        text-align: right;
+    }
+
+    /* Ajustar el total para que ocupe toda la línea */
+    .total-carrito {
+        text-align: left;
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+    /* Botón finalizar compra más grande y en ancho completo */
+    .finalizar-compra-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.2rem;
+    }
+
+    /* Ajustar la posición del regalo y los botones */
+    .regalo {
+        font-size: 1rem;
+        width: 100%;
+        text-align: left;
+    }
+
+    .botones-grupales {
+        width: 100%;
+        text-align: left;
+        margin-top: 20px;
+    }
+
+    /* Ajustar el espacio entre el total y la lista de productos */
+    .carrito-item {
+        margin-bottom: 15px;
+    }
+
+    /* Asegurarse que el logo en el header sea más pequeño */
+    .logo {
+        width: 80px;
+        height: auto;
+    }
+}
+
+/* Estilos para pantallas grandes (computadoras de escritorio) */
+@media (min-width: 1024px) {
+    .carrito-contenido {
+        flex-direction: row;
+    }
+
+    .carrito-item {
+        flex-direction: row;
+    }
+
+    .producto-info img {
+        width: 120px;
+    }
+}

@@ -1,0 +1,159 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.logo {
+  height: 100px;
+  width: 100px;
+}
+
+.header {
+  margin: 0;
+  padding: 0;
+  background-color: v.$blanco;
+
+  .contenido-header {
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  h1 {
+    color: v.$rosado;
+  }
+}
+
+@include m.tablet {
+  .enlaces-header {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem 0;
+    border-bottom: 2px solid grey;
+
+    a {
+      color: v.$rosado;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: v.$negro;
+      }
+    }
+  }
+}
+
+@include m.tabletMax {
+  .enlaces-header {
+    display: none;
+  }
+}   
+
+.derecha {
+  position: absolute;
+  right: 2rem;
+  top: 5rem;
+
+  .iconos{
+    @include m.telefono{
+      display: flex;
+    gap: 2rem;
+    }
+  }
+}
+
+.izquierda {
+  position: absolute;
+  display: flex;
+  gap: 2rem;
+  left: 2rem;
+  top: 5rem;
+
+  a {
+    color: v.$rosado;
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: v.$negro;
+    }
+  }
+}
+
+/* Menú Hamburguesa */
+.menu-hamburguesa {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  position: absolute;
+  top: 6rem;
+  left: 2.5rem;
+
+  span {
+    width: 25px;
+    height: 3px;
+    background-color: v.$negro;
+  }
+}
+
+@include m.tabletMax {
+  .menu-hamburguesa {
+    display: flex;
+  }
+
+  .izquierda {
+    display: none;
+  }
+}
+
+/* Mostrar enlaces al hacer clic */
+.enlaces-header.activo {
+  @include m.tabletMax {
+    display: flex;
+    flex-direction: column;
+
+    a {
+      color: v.$rosado;
+      font-weight: bold;
+      transition: color 0.3s ease;
+      padding: 0.5rem;
+
+      &:hover {
+        color: v.$negro;
+      }
+    }
+  }
+}
+/* Estilos generales de la barra de búsqueda */
+.barra-busqueda {
+  display: none; /* Ocultar por defecto */
+  width: 100%; /* Tomar todo el ancho */
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.input-buscar {
+  width: calc(100% - 50px); /* Ajusta el ancho dejando espacio para el botón */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.boton-buscar {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* Mostrar la barra de búsqueda en dispositivos móviles */
+@media (max-width: 768px) {
+  .barra-busqueda {
+      display: flex;
+      align-items: center;
+  }
+  .buscar-none{
+    display: none;
+  }
+}

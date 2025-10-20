@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emella</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="build/css/app.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor contenido-header">
+            <div class="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="izquierda">
+                <a href="#">Nosotros</a>
+                <a href="#">Blog</a>
+            </nav>
+            <div class="medio">
+                <a href="index.html"><img class="logo" height="100px" width="100px" src="src/img/gallery/emella.png"
+                        alt=""></a>
+            </div>
+            <div class="derecha">
+                <div class="iconos">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                        <path d="M21 21l-6 -6" />
+                    </svg>
+
+                    <a href="/login.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="30"
+                            height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                            <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                        </svg>
+                    </a>
+
+                    <a href="/favoritos.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="30"
+                            height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </a>
+
+                    <a href="/carrito.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-shopping-bag"
+                            width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304z" />
+                            <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+        <!-- Sección para los enlaces -->
+        <nav class="contenedor enlaces-header">
+            <a href="productos/labiales.html">Labiales</a>
+            <a href="productos/polvos.html">Polvos</a>
+            <a href="productos/rubores.html">Rubores</a>
+            <a href="productos/sombras.html">Sombras</a>
+            <a href="productos/baseycorrecto.html">Base y Corrector</a>
+            <a href="productos/pestanas.html">Pestañas</a>
+            <a href="productos/cejas.html">Cejas</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="contenedor-login">
+
+            <div class="botones-login">
+                <button id="login-btn">Iniciar Sesion</button>
+                <button id="registrar-btn">Crear Cuenta</button>
+            </div>
+
+            <!-- Formulario Iniciar Sesion -->
+            <div id="login-form" class="form active">
+                <h2>Iniciar Sesion</h2>
+                <button class="google-btn">Ingresa con Google</button>
+                <p class="opcion">----- O tambien puedes -----</p>
+
+                <label>Correo Electronico</label>
+                <input type="email" placeholder="Ingresa tu correo electronico" required>
+
+                <label>Contrasena</label>
+                <input type="password" id="login-password" placeholder="Ingres tu contrasena" required>
+
+                <div class="show-password">
+                    <input class="margin" type="checkbox" id="show-login-password">
+                    <label class="margin" for="show-login-password">Mostrar Contrasena</label>
+                </div>
+
+                <a href="#" class="forgot-password">¿Has olvidado tu contraseña?</a>
+
+                <button class="submit-btn">Iniciar Sesion</button>
+            </div>
+
+            <!-- FORMULARIO DE REGISTRO -->
+            <div id="register-form" class="form register">
+                <h2>Crear Cuenta</h2>
+                <button class="google-btn">Ingresa con Google</button>
+                <p class="opcion">----- O tambien puedes -----</p>
+
+                <label>Nombre</label>
+                <input type="text" placeholder="Ingresa tu nombres" required>
+
+                <label>Apellido</label>
+                <input type="text" placeholder="Ingresa tus apellidos" required>
+
+                <label>Correo electronico</label>
+                <input type="email" placeholder="Ingresa tu correo electronico" required>
+
+                <label>Contraseña</label>
+                <input type="password" id="register-password" placeholder="Ingresa tu contraseña" required>
+
+                <div class="show-password">
+                    <input type="checkbox" id="show-register-password">
+                    <label for="show-register-password">Mostrar contraseña</label>
+                </div>
+
+                <div class="terms">
+                    <input type="checkbox" id="accept-terms" required>
+                    <label for="accept-terms">
+                        Confirmo que he leído y acepto
+                        <a href="#">Términos y Condiciones</a> y
+                        <a href="#">Política de Privacidad</a>.
+                    </label>
+                </div>
+
+                <button class="submit-btn">Crear Cuenta</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="contenedor contenedor-informacion">
+        <!-- Sección de Ubicación -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">TIENDA EN LINEA/SAN PEDRO SULA</h6>
+            <p class="texto-footer">
+                Barrio Los Andes <br>
+                Realizamos envíos a cualquier <br>
+                parte de Honduras
+            </p>
+        </div>
+
+        <!-- Sección de Contacto -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">CONTÁCTANOS</h6>
+            <p class="texto-footer">
+                EMELLA, S. De R. L. <br>
+                Llamadas: +504 9867-7946 <br>
+                emella83@gmail.com
+            </p>
+        </div>
+
+        <!-- Sección de Términos y Condiciones -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Términos y Condiciones</h6>
+            <p class="texto-footer">
+                Términos del servicio<br>
+                Política de Cambios <br>
+                Política de Privacidad
+            </p>
+        </div>
+
+        <!-- Sección de Redes Sociales -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Síguenos</h6>
+            <p class="texto-footer">Síguenos en nuestras redes sociales</p>
+
+            <div class="iconos-container">
+                <!-- Icono Instagram -->
+                <div class="icono">
+                    <p class="icono-nombre">Instagram</p>
+                    <a href="https://www.instagram.com/emellapw/"
+                        target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-instagram"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" />
+                            <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                            <path d="M16.5 7.5l0 .01" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono Facebook -->
+                <div class="icono">
+                    <p class="icono-nombre">Facebook</p>
+                    <a href="https://www.facebook.com/profile.php?id=61564186261532&mibextid=ZbWKwL" target="_blank"
+                        class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-facebook"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono TikTok -->
+                <div class="icono">
+                    <p class="icono-nombre">TikTok</p>
+                    <a href="" target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-tiktok"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-btn">
+        <a href="https://wa.me/50498677946" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" width="60"
+                height="60">
+        </a>
+    </div>
+
+    <!-- Derechos reservados -->
+    <footer class="derechos">
+        <p>© 2025, Emella Makeup</p>
+    </footer>
+    
+    <script src="build/js/app.js"></script>
+    <script>
+        document.getElementById('register-form').querySelector('.submit-btn').addEventListener('click', async (event) => {
+            event.preventDefault();
+            const nombre = document.querySelector('#register-form input[placeholder="Ingresa tu nombres"]').value;
+const apellido = document.querySelector('#register-form input[placeholder="Ingresa tus apellidos"]').value;
+const email = document.querySelector('#register-form input[placeholder="Ingresa tu correo electronico"]').value;
+const password = document.querySelector('#register-form input[placeholder="Ingresa tu contraseña"]').value;
+
+            const acceptTerms = document.getElementById('accept-terms').checked;
+
+            // Verificar que todos los campos requeridos están completos
+            if (!nombre || !apellido || !email || !password || !acceptTerms) {
+                alert('Todos los campos son requeridos.');
+                return;
+            }
+
+            const response = await fetch('http://localhost:3000/register', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ nombre, apellido, email, password })
+            });
+
+            const data = await response.json();
+            if (response.ok) {
+                alert('Usuario registrado con éxito');
+                document.getElementById('login-btn').click(); // Redirigir al login después de registrar
+            } else {
+                alert('Error: ' + data.message);
+            }
+        });
+
+
+        document.getElementById('login-form').querySelector('.submit-btn').addEventListener('click', async (event) => {
+            event.preventDefault();
+
+            const email = document.querySelector('input[placeholder="Ingresa tu correo electronico"]').value;
+            const password = document.querySelector('input[placeholder="Ingres tu contrasena"]').value;
+
+            const response = await fetch('http://localhost:3000/login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ email, password })
+            });
+
+            const data = await response.json();
+            if (response.ok) {
+                alert('Inicio de sesión exitoso');
+                localStorage.setItem('token', data.token); // Guardamos el token en el localStorage
+                window.location.href = '/'; // Redirigir a la página principal después de iniciar sesión
+            } else {
+                alert('Error: ' + data.message);
+            }
+        });
+    </script>
+</body>
+
+</html>

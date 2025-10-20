@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="/build/css/app.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor contenido-header">
+            <div class="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="izquierda">
+                <a href="#">Nosotros</a>
+                <a href="#">Blog</a>
+            </nav>
+            <div class="medio">
+                <a href="index.html"><img class="logo" height="100px" width="100px" src="src/img/gallery/emella.png"
+                        alt=""></a>
+            </div>
+            <div class="derecha">
+                <div class="iconos">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="30"
+                        height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                        <path d="M21 21l-6 -6" />
+                    </svg>
+
+                    <a href="login.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="30"
+                            height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                            <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                        </svg>
+                    </a>
+
+                    <a href="favoritos.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart" width="30"
+                            height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </a>
+
+                    <a href="carrito.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-shopping-bag"
+                            width="30" height="30" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304z" />
+                            <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Sección para los enlaces -->
+        <nav class="contenedor enlaces-header">
+            <a href="productos/labiales.html">Labiales</a>
+            <a href="productos/polvos.html">Polvos</a>
+            <a href="productos/rubores.html">Rubores</a>
+            <a href="productos/sombras.html">Sombras</a>
+            <a href="productos/baseycorrecto.html">Base y Corrector</a>
+            <a href="productos/pestanas.html">Pestañas</a>
+            <a href="productos/cejas.html">Cejas</a>
+        </nav>
+    </header>
+
+    <main class="contenedor carrito">
+        <h4 class="titulo-producto">Carrito de Compras</h4>
+
+        <!-- Nuevos botones grupales -->
+        <div class="botones-grupales">
+            <button id="eliminar-todo-carrito" class="eliminar-btn">Eliminar Todos del Carrito</button>
+        </div>
+
+        <!-- Contenedor principal que agrupa los productos y el total -->
+        <div class="carrito-contenido">
+            <!-- Contenedor del carrito -->
+            <div id="carrito-list">
+                <!-- Productos se agregarán dinámicamente aquí -->
+            </div>
+
+            <!-- Sección de total, ahora posicionada a la derecha del carrito -->
+            <div class="total-carrito">
+                <p>Total: <span id="total-precio">L 0.00</span></p>
+                <p>Envío calculado en el momento de la compra</p>
+                <div class="regalo">
+                    🎁 ¿Necesitas envoltura de regalo o agregar una nota?
+                </div>
+                <button class="finalizar-compra-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <div class="contenedor contenedor-informacion">
+        <!-- Sección de Ubicación -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">TIENDA EN LINEA/SAN PEDRO SULA</h6>
+            <p class="texto-footer">
+                Barrio Los Andes <br>
+                Realizamos envíos a cualquier <br>
+                parte de Honduras
+            </p>
+        </div>
+
+        <!-- Sección de Contacto -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">CONTÁCTANOS</h6>
+            <p class="texto-footer">
+                EMELLA, S. De R. L. <br>
+                Llamadas: +504 9951-7854 <br>
+                emella83@gmail.com
+            </p>
+        </div>
+
+        <!-- Sección de Términos y Condiciones -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Términos y Condiciones</h6>
+            <p class="texto-footer">
+                Términos del servicio<br>
+                Política de Cambios <br>
+                Política de Privacidad
+            </p>
+        </div>
+
+        <!-- Sección de Redes Sociales -->
+        <div class="ubicacion">
+            <h6 class="titulo-footer">Síguenos</h6>
+            <p class="texto-footer">Síguenos en nuestras redes sociales</p>
+
+            <div class="iconos-container">
+                <!-- Icono Instagram -->
+                <div class="icono">
+                    <p class="icono-nombre">Instagram</p>
+                    <a href="https://www.instagram.com/emellapw/"
+                        target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-instagram"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z" />
+                            <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                            <path d="M16.5 7.5l0 .01" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono Facebook -->
+                <div class="icono">
+                    <p class="icono-nombre">Facebook</p>
+                    <a href="https://www.facebook.com/profile.php?id=61564186261532&mibextid=ZbWKwL" target="_blank"
+                        class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-facebook"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Icono TikTok -->
+                <div class="icono">
+                    <p class="icono-nombre">TikTok</p>
+                    <a href=" " target="_blank" class="icono">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-tiktok"
+                            width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-btn">
+        <a href="https://wa.me/50498677946" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" width="60"
+                height="60">
+        </a>
+    </div>
+
+    <!-- Derechos reservados -->
+    <footer class="derechos">
+        <p>© 2025, Emella Makeup</p>
+    </footer>
+
+    <script>
+        
+        // Cargar el carrito de productos desde localStorage
+        function cargarCarrito() {
+            // Se obtiene el carrito del localStorage. localStorage.getItem('carrito') devuelve un string.
+            // JSON.parse convierte ese string en un objeto. Si no hay carrito, se asigna un array vacío.
+            const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+            // Se obtiene el elemento del DOM donde se mostrará la lista del carrito, utilizando su ID 'carrito-list'.
+            const carritoList = document.getElementById('carrito-list');
+
+            // Se vacía el contenido previo del carrito en la interfaz, para evitar duplicados al cargar.
+            carritoList.innerHTML = '';
+
+            // Se inicializa una variable para acumular el total del carrito.
+            let totalCarrito = 0;
+
+            // Se recorre cada producto en el carrito con un bucle forEach.
+            carrito.forEach(producto => {
+                // Se crea un nuevo elemento div para representar cada item en el carrito.
+                const fila = document.createElement('div');
+
+                // Se asigna una clase CSS a este div para poder estilizarlo.
+                fila.className = 'carrito-item';
+
+                // Se calcula el total de cada producto (precio * cantidad) y se almacena en totalProducto.
+                const totalProducto = producto.precio * producto.cantidad;
+
+                // Se suma el total de este producto al total general del carrito.
+                totalCarrito += totalProducto;
+
+                // Se establece el contenido HTML de la fila, usando template literals para incrustar variables.
+                fila.innerHTML = `
+            <div class="producto-info">
+                <button class="eliminar-producto_carrito" 
+                data-nombre="${producto.nombre}"
+                data-descripcion="${producto.descripcion}"
+                data-precio="${producto.precio}">
+                    x
+                </button>
+                <img src="${producto.imagen}" alt="${producto.nombre}">
+                <div class="info-producto">
+                    <h4>${producto.nombre}</h4>
+                    <p>${producto.descripcion}</p>
+                    <p>Precio: LPS ${producto.precio}</p>
+                </div>
+            </div>
+            <div class="producto-cantidad">
+                <input type="number" min="1" value="${producto.cantidad}" data-nombre="${producto.nombre}" class="cantidad-input">
+            </div>
+            <div class="producto-total">
+                <p>LPS ${totalProducto.toFixed(2)}</p>
+            </div>
+        `;
+
+                // Se añade la nueva fila creada al carrito en el DOM.
+                carritoList.appendChild(fila);
+            });
+
+            // Se actualiza el elemento que muestra el total del carrito en la interfaz.
+            document.getElementById('total-precio').innerHTML = `L ${totalCarrito.toFixed(2)}`;
+        }
+
+        // Actualizar la cantidad y el total cuando el usuario cambia la cantidad de un producto
+        document.addEventListener('change', (event) => {
+            // Se verifica si el elemento que generó el evento es un input con la clase 'cantidad-input'.
+            if (event.target.classList.contains('cantidad-input')) {
+                // Se obtiene el nombre del producto del atributo 'data-nombre' del input.
+                const nombre = event.target.getAttribute('data-nombre');
+
+                // Se convierte el valor del input a un número entero.
+                const nuevaCantidad = parseInt(event.target.value);
+
+                // Se llama a la función para actualizar la cantidad de ese producto en el carrito.
+                actualizarCantidad(nombre, nuevaCantidad);
+
+                // Se recarga el carrito para reflejar los cambios en la interfaz.
+                cargarCarrito(); // Recargar para reflejar cambios
+            }
+        });
+
+        // Función para actualizar la cantidad de un producto en el carrito
+        function actualizarCantidad(nombre, cantidad) {
+            // Se obtiene nuevamente el carrito del localStorage.
+            const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+            // Se busca el producto en el carrito que coincida con el nombre proporcionado.
+            const producto = carrito.find(p => p.nombre === nombre);
+
+            // Si el producto existe en el carrito, se actualiza su cantidad.
+            if (producto) {
+                producto.cantidad = cantidad;
+
+                // Se guarda el carrito actualizado de nuevo en el localStorage.
+                localStorage.setItem('carrito', JSON.stringify(carrito));
+            }
+        }
+        //Eliminar productos especificos
+        document.addEventListener('click', (event) => {
+            if (event.target.classList.contains('eliminar-producto_carrito')) {
+                const nombreProducto = event.target.getAttribute('data-nombre');
+                const descripcionProducto = event.target.getAttribute('data-descripcion');
+                const precioProducto = parseFloat(event.target.getAttribute('data-precio'));
+
+                eliminarProducto_carrito(nombreProducto, descripcionProducto, precioProducto);
+            }
+        });
+
+        function eliminarProducto_carrito(nombre, descripcion, precio) {
+            let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+            carrito = carrito.filter(producto =>
+                !(producto.nombre === nombre &&
+                    producto.descripcion === descripcion &&
+                    producto.precio === precio)
+            );
+            localStorage.setItem('carrito', JSON.stringify(carrito));
+
+            cargarCarrito();
+        }
+
+        //Fucion para eliminar todos del carrito
+        function eliminarTodosCarrito() {
+            localStorage.removeItem('carrito');
+            cargarCarrito();
+        }
+        document.getElementById('eliminar-todo-carrito').addEventListener('click', eliminarTodosCarrito);
+
+        // Inicializar el carrito al cargar la página
+        window.onload = cargarCarrito;
+
+    </script>
+    <script src="/build/js/app.js"></script>
+    <script>
+document.querySelector('.finalizar-compra-btn').addEventListener('click', async () => {
+    // Obtén el carrito de localStorage
+    const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+    const total = carrito.reduce((acc, producto) => acc + (producto.precio * producto.cantidad), 0);
+
+    // Verifica si el usuario está autenticado
+    const token = localStorage.getItem('token');
+    if (!token) {
+        alert('Debes iniciar sesión para realizar la compra.');
+        window.location.href = '/login.html'; // Redirigir a la página de login
+        return;
+    }
+
+    // Decodificar el token para obtener el usuario_id
+    const usuarioId = JSON.parse(atob(token.split('.')[1])).id;
+
+    // Verifica que haya productos en el carrito
+    if (carrito.length === 0) {
+        alert('El carrito está vacío. Agrega productos antes de realizar la compra.');
+        return;
+    }
+
+    // Envía los datos al servidor
+    try {
+        const response = await fetch('http://localhost:3000/compras', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${token}`
+            },
+            body: JSON.stringify({ usuario_id: usuarioId, productos: carrito, total })
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            alert('Compra realizada con éxito');
+            localStorage.removeItem('carrito'); // Limpiar el carrito
+            cargarCarrito(); // Actualizar el carrito en la interfaz
+        } else {
+            alert('Loguearse antes de realizar la compra ' + data.message);
+        }
+    } catch (error) {
+        alert('Error al realizar la compra: ' + error.message);
+    }
+});
+
+
+    </script>
+    </body>
+
+</html>
